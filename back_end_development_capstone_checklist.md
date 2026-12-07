@@ -28,31 +28,31 @@
 
 ## Module 2: Creating Get Songs Service with Flask (`Back-End-Development-Songs`)
 
-* \[ \] **Task 6 (URL):** Public GitHub URL of `README.md` in `Back-End-Development-Songs`
+* \[x\] **Task 6 (URL):** Public GitHub URL of `README.md` in `Back-End-Development-Songs`
 
   * *Format:* `https://github.com/<username>/Back-End-Development-Songs/blob/main/README.md`
 
-* \[ \] **Task 7 (Text Output):** `curl` command and output showing `/health` endpoint response with status `OK`
+* \[x\] **Task 7 (Text Output):** `curl` command and output showing `/health` endpoint response with status `OK`
 
   * *File Name:* `songs-ex1-health-curl`
 
-* \[ \] **Task 8 (Text Output):** `curl` command and output showing `GET /song` endpoint response with song data
+* \[x\] **Task 8 (Text Output):** `curl` command and output showing `GET /song` endpoint response with song data
 
   * *File Name:* `songs-ex2-get-song-curl`
 
-* \[ \] **Task 9 (Text Output):** `curl` command and output confirming successful `PUT` request with updated song data
+* \[x\] **Task 9 (Text Output):** `curl` command and output confirming successful `PUT` request with updated song data
 
   * *File Name:* `songs-ex5-put-song-passing`
 
-* \[ \] **Task 10 (Text Output):** `curl` command and output confirming successful `DELETE` operation
+* \[x\] **Task 10 (Text Output):** `curl` command and output confirming successful `DELETE` operation
 
   * *File Name:* `songs-ex6-delete-song-passing`
 
 ## Module 3: Main Django Application (`Back-end-Development-Capstone`)
 
-* \[ \] **Task 11 (URL):** Public GitHub repository URL with the exact name `Back-end-Development-Capstone`
+* \[x\] **Task 11 (URL):** Public GitHub URL of `README.md` in `Back-end-Development-Capstone`
 
-  * *Format:* `https://github.com/<username>/Back-end-Development-Capstone`
+  * *Format:* `https://github.com/<username>/Back-end-Development-Capstone/blob/main/README.md`
 
 * \[ \] **Task 12 (Text Output):** Terminal output showing complete and successful Django migrations
 
